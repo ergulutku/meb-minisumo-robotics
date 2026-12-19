@@ -7,21 +7,21 @@ Engineering notes, control architecture, and team-lead breakdown from the MEB In
 
 ---
 
-## 📌 Overview
+## Overview
 Mini Sumo is a high-speed autonomous robotics competition where compact robots must detect, engage, and push an opponent out of a circular *dohyo* ring while staying inside the white boundary line.
 
 This repository documents the system architecture, sensor-filtering approach, state-based control logic, and hardware integration takeaways from two competition seasons.
 
 ---
 
-## 🎯 Role & Competitive Results
+## Role & Competitive Results
 - **16th Edition (2023–2024):** Team Captain — placed **16th out of 370 active robots**.
 - **17th Edition (2024–2025):** Team Captain & Primary Software/Hardware Lead (*Horoz* team).
 - **Focus Areas:** Embedded control logic, sensor fusion/filtering, power stability, mechanical packaging, and match strategy.
 
 ---
 
-## ⚙️ System Architecture
+## System Architecture
 
 The robot's autonomy loop is structured around fast, deterministic transitions rather than heavy computation:
 
@@ -45,7 +45,7 @@ The robot's autonomy loop is structured around fast, deterministic transitions r
 
 ---
 
-## 🧩 Illustrative Control Logic (Pseudo-Code)
+## Illustrative Control Logic (Pseudo-Code)
 
 ```c
 // High-level match loop (illustrative pseudo-code only)
